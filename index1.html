@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="container">
+        This is a container
+    </div>
+
+    <div class="ex1">
+
+    
+    </div>
+
+    <div class="ex2">
+
+    </div>
+
+    <div class="ex3">
+
+    </div>
+
+    <div class="ex45">
+
+    </div>
+
+    <div class="ex10">
+
+    </div>
+
+    <script src="https://unpkg.com/supersimpledev/react.js"></script>
+    <script src="https://unpkg.com/supersimpledev/react-dom.js"></script>
+    <script src="https://unpkg.com/supersimpledev/babel"></script>
+    <script src="https://unpkg.com/supersimpledev/dayjs.js"></script>
+
+    <script type="text/babel">
+        const button = <button>Hello</button>
+        const para = <p> Hey I am a paragraph </p>
+        const div = (
+            <div>
+                <button>Hello inside Div</button>
+                <p> Hey I am a paragraph inside Div {4 + 5}</p>
+            </div>
+        )
+
+        let container = document.querySelector(".container")
+        ReactDOM.createRoot(container).render("Welcome to this course")
+        ReactDOM.createRoot(container).render(button)
+        ReactDOM.createRoot(container).render(para)
+        ReactDOM.createRoot(container).render(div)
+
+
+        let btn = <button>Good Job!</button>
+        let elem = document.querySelector(".ex1")
+        ReactDOM.createRoot(elem).render(btn)
+
+
+        // let name = prompt("Enter your Name Bitch")
+        let paragraph = <p>My name is sanjib</p>
+        let ex2 = document.querySelector(".ex2")
+        ReactDOM.createRoot(ex2).render(paragraph)
+
+
+        const dick = (
+            <div><p>Cotton Socks</p>
+            <p>Price: 10$</p>
+            <button>Add To Cart</button>
+            </div>
+        )
+
+        let ex3 = document.querySelector(".ex3")
+
+        ReactDOM.createRoot(ex3).render(dick)
+
+
+        let pOs = 10
+        let pOt = 8
+
+        let productCost = pOs+ 2*pOt
+        
+        console.log(productCost)
+
+        let p = <p>Product Cost : ${productCost}</p>
+        let ex45 = document.querySelector(".ex45")
+
+        ReactDOM.createRoot(ex45).render(p)
+
+        console.log(dayjs().format("MMMM D"))
+
+        let time
+        setInterval(()=>{
+
+            time = dayjs().format("hh:mm:ss")
+            console.log(time)
+            let cTime = <p>Current Time: {time}</p>
+            root.render(cTime)
+
+        },1000)
+ 
+        let root = ReactDOM.createRoot(document.querySelector(".ex10"))
+
+        
+    </script>
+</body>
+
+</html>
